@@ -1,0 +1,19 @@
+{
+    "name": "@agentic-economy/agent-analyst",
+    "version": "0.1.0",
+    "private": true,
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "dev": "ts-node src/index.ts"
+    },
+    "dependencies": {
+        "@agentic-economy/shared-types": "workspace:*",
+        "@agentic-economy/protocol-x402": "workspace:*",
+        "playwright": "^1.40.0"
+    },
+    "devDependencies": {
+        "typescript": "^5",
+        "ts-node": "^10"
+    }
+}

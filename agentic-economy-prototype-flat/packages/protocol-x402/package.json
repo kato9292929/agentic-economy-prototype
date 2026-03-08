@@ -1,0 +1,15 @@
+{
+    "name": "@agentic-economy/protocol-x402",
+    "version": "0.1.0",
+    "private": true,
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc"
+    },
+    "dependencies": {
+        "@agentic-economy/shared-types": "workspace:*"
+    },
+    "devDependencies": {
+        "typescript": "^5"
+    }
+}
